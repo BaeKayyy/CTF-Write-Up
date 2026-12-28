@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — Naruto Sign</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%230b0a08'/%3E%3Cpath d='M24 10c7.7 0 14 6.3 14 14 0 5.5-4.5 10-10 10-4.1 0-7.5-3.4-7.5-7.5 0-3 2.5-5.5 5.5-5.5 2.2 0 4 1.8 4 4' fill='none' stroke='%23e6531c' stroke-width='3' stroke-linecap='square'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Shippori+Mincho:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="util-bar">
+      <div class="container util-row">
+        <span class="util-tag"><span class="util-dot"></span>Live archive</span>
+        <span class="util-clock" id="nav-clock"></span>
+      </div>
+    </div>
+    <nav class="container nav">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 10c7.7 0 14 6.3 14 14 0 5.5-4.5 10-10 10-4.1 0-7.5-3.4-7.5-7.5 0-3 2.5-5.5 5.5-5.5 2.2 0 4 1.8 4 4" stroke="currentColor" stroke-width="3" stroke-linecap="square" />
+        </svg>
+        Naruto Sign
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html"><span class="nav-index">01</span>Home</a></li>
+        <li><a href="characters.html"><span class="nav-index">02</span>Roster</a></li>
+        <li><a href="sign-in.html" class="active"><span class="nav-index">03</span>Hokage Office</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="ph ph-list"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-shell">
+    <div class="auth-side">
+      <div class="auth-side-icon"><i class="ph ph-shield-star"></i></div>
+      <h2>Authorized personnel only.</h2>
+      <p>All sign-in attempts are logged.</p>
+    </div>
+    <div class="auth-main">
+      <div class="auth-card" id="auth-card">
+        <div class="auth-icon"><i class="ph ph-lock-key"></i></div>
+        <h1>Sign in</h1>
+
+        <div class="form-message error" id="form-message">
+          <i class="ph ph-warning-circle"></i>
+          <span id="form-message-text"></span>
+        </div>
+
+        <form id="login-form">
+          <div class="field">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" autocomplete="username" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" autocomplete="current-password" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+            <span class="spinner"></span>
+            <i class="ph ph-sign-in"></i>
+            <span class="btn-label">Sign in</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/sign-in.js"></script>
+</body>
+</html>

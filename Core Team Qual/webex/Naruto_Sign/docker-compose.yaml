@@ -1,0 +1,13 @@
+services:
+  app:
+    build:
+      context: .
+    expose:
+      - "1805"
+    environment:
+      PORT: 1805
+      MONGO_URL: mongodb://127.0.0.1:27017
+      DB_NAME: narutosign
+      SESSION_SECRET: ${SESSION_SECRET:-change-me-in-production}
+      DYNAMIC_FLAG: ${DYNAMIC_FLAG:-}
+      FLAG: ${FLAG:-HF10{set_the_FLAG_environment_variable}}

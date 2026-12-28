@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<WifiConfigStoreData>
+    <int name="Version" value="3" />
+    <NetworkList>
+        <Network>
+            <WifiConfiguration>
+                <string name="ConfigKey">&quot;LeadOps-5G&quot;WPA_PSK</string>
+                <string name="SSID">&quot;LeadOps-5G&quot;</string>
+                <string name="PreSharedKey">&quot;all1n4ena2024&quot;</string>
+                <boolean name="HiddenSSID" value="false" />
+                <string name="CreatorName">com.android.settings</string>
+                <long name="CreationTime" value="1700000000000" />
+            </WifiConfiguration>
+        </Network>
+        <Network>
+            <WifiConfiguration>
+                <string name="ConfigKey">&quot;Rumah_Dimas&quot;WPA_PSK</string>
+                <string name="SSID">&quot;Rumah_Dimas&quot;</string>
+                <string name="PreSharedKey">&quot;sayangkeluarga99&quot;</string>
+                <boolean name="HiddenSSID" value="false" />
+                <string name="CreatorName">com.android.settings</string>
+                <long name="CreationTime" value="1700000000000" />
+            </WifiConfiguration>
+        </Network>
+        <Network>
+            <WifiConfiguration>
+                <string name="ConfigKey">&quot;Starbucks WiFi&quot;WPA_PSK</string>
+                <string name="SSID">&quot;Starbucks WiFi&quot;</string>
+                
+                <boolean name="HiddenSSID" value="false" />
+                <string name="CreatorName">com.android.settings</string>
+                <long name="CreationTime" value="1700000000000" />
+            </WifiConfiguration>
+        </Network>
+        <Network>
+            <WifiConfiguration>
+                <string name="ConfigKey">&quot;Indihome-A1B2&quot;WPA_PSK</string>
+                <string name="SSID">&quot;Indihome-A1B2&quot;</string>
+                <string name="PreSharedKey">&quot;rumahaman2023&quot;</string>
+                <boolean name="HiddenSSID" value="false" />
+                <string name="CreatorName">com.android.settings</string>
+                <long name="CreationTime" value="1700000000000" />
+            </WifiConfiguration>
+        </Network>
+        <Network>
+            <WifiConfiguration>
+                <string name="ConfigKey">&quot;Kost_Pak_Budi&quot;WPA_PSK</string>
+                <string name="SSID">&quot;Kost_Pak_Budi&quot;</string>
+                <string name="PreSharedKey">&quot;kost12345&quot;</string>
+                <boolean name="HiddenSSID" value="false" />
+                <string name="CreatorName">com.android.settings</string>
+                <long name="CreationTime" value="1700000000000" />
+            </WifiConfiguration>
+        </Network>
+    </NetworkList>
+</WifiConfigStoreData>
