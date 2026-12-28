@@ -1,0 +1,1 @@
+lgi skill issue sama pwn, ledekin aja, masih belajar (https://chatgpt.com/c/6b32c79a-88c0-83ec-a13f-a6757cc5569a)
